@@ -82,5 +82,5 @@ flutter test
 ## Hasil `flutter test`
 
 ```
-(tempel output flutter test di sini)
+00:04 +6: All tests passed!     
 ```
